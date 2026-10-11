@@ -10,5 +10,5 @@ The Explanation section provides **understanding-oriented** discussions. It answ
 - [**Physical-AI Inference Strategy**](physical-ai-inference-strategy): The two-stage evolution from remote GPU ZeroMQ policy serving to onboard Hailo-8 M.2 NPU INT8 acceleration.
 - [**Hardware Control Loop & STS3215 Bus**](hardware-control-loop): How `lekiwi_ftservo_hardware` isolates real-time 50Hz `ros2_control` execution from non-blocking serial bus I/O.
 - [**Decision FSM & Stockfish Engine**](decision-and-fsm): Lifecycle state transitions, chess move evaluation, and verification gating before physical execution.
-- [**Architecture Decision Records (ADR Index)**](adr/index): Catalog of immutable records documenting critical system engineering decisions.
+- [**Architecture Decision Records (ADR Index)**](Adr-Overview): Catalog of immutable records documenting critical system engineering decisions.
 

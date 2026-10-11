@@ -1,0 +1,27 @@
+# How-To Guides: Operational Problem-Solving
+
+How-To Guides are **task-oriented** recipes that escort developers through specific operational procedures. They assume foundational knowledge of LeKiwi and focus directly on achieving practical outcomes.
+
+---
+
+## 🛠️ Guide Categories
+
+### Deployment & Networking
+- [**Distributed Pi 5 Docker & PC Zenoh Setup**](distributed-pi5-docker-and-pc-zenoh-setup): Deploy the robot runtime stack inside Docker on Raspberry Pi 5 and establish zero-multicast Zenoh connection with remote PC workstations for RViz2 monitoring.
+
+### Hardware & Teleoperation
+- [**Udev Rules & Serial Bus Setup**](udev-and-serial-setup): Configure stable device symlinks and access rights for Feetech servos and IMUs.
+- [**Motor Bus Fault Recovery**](motor-bus-troubleshooting): Identify servo communication timeouts, clear hardware faults, and reset motor bus torque.
+- [**Teleoperation Arm Setup**](teleop-arm-setup): Calibrate and configure the Zhongli leader arm for bilateral or unilateral demonstration teaching.
+
+### Sensor Calibration
+- [**Stereo Camera & Hand-Eye Calibration**](stereo-and-handeye-calibration): Compute camera intrinsic parameters, stereo rectification matrices, and the robot base-to-camera transformation.
+
+### Physical-AI & Policy Serving
+- [**Record MCAP Demonstration Episodes**](record-mcap-episodes): Collect structured episodes with automated labeling and metadata via gamepad D-Pad.
+- [**Convert MCAP to LeRobot Dataset**](convert-rosbag-to-lerobot): Export rosbags into Hugging Face LeRobot format for policy training.
+- [**Deploy ZeroMQ Policy Server**](deploy-zeromq-policy-server): Set up low-latency binary streaming between GPU workstations and LeKiwi on-board compute.
+
+### Navigation & Localization
+- [**Tune Nav2 for Omni-Base**](tune-nav2-omni-base): Optimize controller plugins, costmaps, and omnidirectional kinematics parameters for the 3-wheel chassis.
+

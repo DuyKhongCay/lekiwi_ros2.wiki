@@ -94,5 +94,5 @@ Once a policy's behavior is verified on physical hardware, it is compiled for ed
 2. **Hailo Dataflow Compiler (DFC)**: The model is parsed and quantized to INT8 using evaluation episodes as the calibration dataset.
 3. **HailoRT Direct Pipeline**: The compiled `.hef` model runs inside `lekiwi_inference` using HailoRT C++ runtime APIs, eliminating wireless latency completely.
 
-For the formal decision record, see [ADR-001: Inference Evolution](adr/ADR-001-async-to-edge-inference-evolution).
+For the formal decision record, see [ADR-001: Inference Evolution](ADR-001-async-to-edge-inference-evolution).
 

@@ -3,7 +3,7 @@
 Tutorials are **learning-oriented** guides that escort developers through hands-on steps to build practical competency with the LeKiwi platform.
 
 > [!TIP]
-> If you are an experienced developer needing to resolve a specific operational issue (e.g., repairing motor bus faults or calibrating cameras), refer instead to the [How-To Guides](../how-to-guides/index).
+> If you are an experienced developer needing to resolve a specific operational issue (e.g., repairing motor bus faults or calibrating cameras), refer instead to the [How-To Guides](How-To-Guides-Overview).
 
 ---
 
