@@ -97,4 +97,4 @@ The node will transition through:
 ## Summary
 You have executed a complete autonomous chess decision cycle and observed how high-level game logic coordinates with low-level robot actions.
 
-**Next Step:** Proceed to [Tutorial 4: LeRobot Imitation Learning](04-lerobot-imitation-learning.md) to explore physical-AI policy serving.
+**Next Step:** Proceed to [Tutorial 4: LeRobot Imitation Learning](04-lerobot-imitation-learning) to explore physical-AI policy serving.

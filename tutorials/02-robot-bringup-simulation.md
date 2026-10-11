@@ -111,4 +111,4 @@ In the RViz2 window, observe the simulated 6-DoF arm smoothly articulating to th
 ## Summary
 You have verified that the robot kinematic chain, controller manager, and coordinate transforms function correctly in mock mode.
 
-**Next Step:** Proceed to [Tutorial 3: Autonomous Chess Mission](03-autonomous-chess-match.md) to explore the game orchestration system.
+**Next Step:** Proceed to [Tutorial 3: Autonomous Chess Mission](03-autonomous-chess-match) to explore the game orchestration system.

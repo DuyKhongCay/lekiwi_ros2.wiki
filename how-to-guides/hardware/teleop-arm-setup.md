@@ -5,7 +5,7 @@ This guide details how to configure the Zhongli / uArm leader arm for manual tel
 ---
 
 ## Hardware Connection
-Connect the Zhongli leader arm via USB. Ensure the persistent symlink `/dev/uarm_leader` is active as configured in [Udev Rules Setup](udev-and-serial-setup.md).
+Connect the Zhongli leader arm via USB. Ensure the persistent symlink `/dev/uarm_leader` is active as configured in [Udev Rules Setup](udev-and-serial-setup).
 
 ---
 

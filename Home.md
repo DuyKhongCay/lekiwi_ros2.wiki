@@ -32,37 +32,37 @@ flowchart TD
 
 
 
--   🎓 **[Tutorials](tutorials/index.md)**
+-   🎓 **[Tutorials](tutorials/index)**
 
     ---
 
     Step-by-step, hands-on learning experiences designed to take newcomers from zero to running an autonomous robot system.
     
-    [➡️ Start learning](tutorials/index.md)
+    [➡️ Start learning](tutorials/index)
 
--   🛠️ **[How-To Guides](how-to-guides/index.md)**
+-   🛠️ **[How-To Guides](how-to-guides/index)**
 
     ---
 
     Task-oriented, recipe-style guides addressing real-world operational challenges such as sensor calibration, bus recovery, and policy serving.
 
-    [➡️ Solve problems](how-to-guides/index.md)
+    [➡️ Solve problems](how-to-guides/index)
 
--   📖 **[Reference](reference/index.md)**
+-   📖 **[Reference](reference/index)**
 
     ---
 
     Accurate, authoritative technical specifications including ROS 2 Actions, Services, Topics, node parameters, package catalogs, and pinouts.
 
-    [➡️ Look up details](reference/index.md)
+    [➡️ Look up details](reference/index)
 
--   💡 **[Architecture & Explanation](explanation/index.md)**
+-   💡 **[Architecture & Explanation](explanation/index)**
 
     ---
 
     In-depth discussions, C4 architecture diagrams, rationale behind design decisions, and Architecture Decision Records (ADRs).
 
-    [➡️ Understand architecture](explanation/index.md)
+    [➡️ Understand architecture](explanation/index)
 
 
 

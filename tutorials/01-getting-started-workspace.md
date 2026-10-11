@@ -15,7 +15,7 @@ Before starting, verify that your environment satisfies these system requirement
 
 > [!TIP]
 > **Running on Raspberry Pi 5 with Docker Container?**
-> If you are deploying directly onto the physical robot (Raspberry Pi 5 with Hailo-8 NPU, CSI stereo cameras, and Feetech serial bus), you can bypass manual host toolchain installation and run the isolated containerized stack. Refer directly to [**Distributed Pi 5 Docker & PC Zenoh Setup**](../how-to-guides/deployment/distributed-pi5-docker-and-pc-zenoh-setup.md).
+> If you are deploying directly onto the physical robot (Raspberry Pi 5 with Hailo-8 NPU, CSI stereo cameras, and Feetech serial bus), you can bypass manual host toolchain installation and run the isolated containerized stack. Refer directly to [**Distributed Pi 5 Docker & PC Zenoh Setup**](../how-to-guides/deployment/distributed-pi5-docker-and-pc-zenoh-setup).
 
 ---
 
@@ -122,5 +122,5 @@ Verify that the custom message interface exists:
 ros2 interface show lekiwi_interfaces/action/ComputeBestMove
 ```
 
-**Next Step:** Proceed to [Tutorial 2: Robot Bringup & Mock Simulation](02-robot-bringup-simulation.md) to launch and visualize the system.
+**Next Step:** Proceed to [Tutorial 2: Robot Bringup & Mock Simulation](02-robot-bringup-simulation) to launch and visualize the system.
 

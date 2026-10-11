@@ -10,7 +10,7 @@ We follow the [Michael Nygard ADR format](https://github.com/joelparkerhenderson
 
 | ADR | Title | Status | Date |
 | :--- | :--- | :---: | :---: |
-| [**ADR-001**](ADR-001-async-to-edge-inference-evolution.md) | Two-Stage Evolution from Remote Async Inference to On-Board Hailo-8 Edge Inference | Accepted | 2026-10-08 |
+| [**ADR-001**](ADR-001-async-to-edge-inference-evolution) | Two-Stage Evolution from Remote Async Inference to On-Board Hailo-8 Edge Inference | Accepted | 2026-10-08 |
 
 ---
 
